@@ -1,3 +1,5 @@
+package dz3110;
+
 public class ChemistryProduct extends Product {
     int combustion_temperature;
 
@@ -7,7 +9,7 @@ public class ChemistryProduct extends Product {
     }
     public void printInfo() {
         System.out.println("-------------------------------");
-        System.out.println("Type: " + "ChemistryProduct\n");
+        System.out.println("Type: " + "dz3110.dz711.ChemistryProduct\n");
         System.out.println("Name: " + Name);
         System.out.println("Category: " + Category);
         System.out.println("Id: " + Id);
